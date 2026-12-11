@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="合同会社蒼源（SOGEN LLC.）公式サイト。ブランドの価値を高め、新たな市場を切り拓く。">
+<title>合同会社蒼源 | SOGEN LLC.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, quiet and formal: a corporate website, bilingual
+   IDEA water from one source branching into many channels (蒼源 = blue source, 販路 = channels)
+   PICTURE full-width delta of silver streams fanning out to named sales channels
+   COLOUR navy #101E30 field, white, silver-grey #B8C9DB accent; white sections below with navy ink
+   TYPE Shippori Mincho display + Noto Sans JP text
+   LAYOUT laptop: nav, title across top, delta beneath full width; phone: title, delta, then sections stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a131f);--ink:light-dark(#101e30,#e8eef5);--sub:light-dark(#4c5d72,#a8b8ca);--line:light-dark(#dbe3ec,#22344a);--navy:#101e30;--navy2:#18304d;--silver:#b8c9db;--silver2:#dfe8f1;--blue:light-dark(#2d5f8f,#8fb3d6);--tint:light-dark(#f3f6f9,#0e1a29)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans JP","Hiragino Sans",sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,h3{font-family:"Shippori Mincho","Hiragino Mincho ProN",serif;font-weight:700;letter-spacing:.02em;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.35}
+.hero{background:linear-gradient(180deg,var(--navy),var(--navy2));color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 20px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;max-width:1180px;margin:0 auto;padding-block:8px}
+.logo{display:flex;align-items:baseline;gap:10px;text-decoration:none}
+.logo b{font-family:"Shippori Mincho",serif;font-size:26px;letter-spacing:.12em}
+.logo span{font-size:13px;color:var(--silver);letter-spacing:.1em}
+.menu{display:flex;align-items:center;gap:clamp(14px,2.4vw,30px);flex-wrap:wrap}
+nav ul{display:flex;gap:clamp(14px,2.2vw,28px);list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;font-size:14px;color:var(--silver2)}
+nav ul a:hover{color:#fff;text-decoration:underline;text-underline-offset:6px}
+.lang{display:flex;border:1px solid rgba(184,201,219,.5);border-radius:4px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--silver2);font:500 13px "Noto Sans JP",sans-serif;padding:7px 12px;cursor:pointer;min-height:36px}
+.lang button[aria-pressed=true]{background:var(--silver);color:var(--navy)}
+.lead{max-width:1180px;margin:0 auto;padding-top:clamp(36px,6vw,72px);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.lead h1{font-size:clamp(30px,4.4vw,52px);line-height:1.4}
+.tag{font-family:"Shippori Mincho",serif;color:var(--silver);font-size:clamp(18px,2vw,22px);margin:14px 0 0;letter-spacing:.04em}
+.intro{margin:0;color:#cdd9e6}
+.fig{position:relative;height:clamp(250px,32vw,380px);max-width:1180px;margin:clamp(20px,3vw,36px) auto 0}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.fig svg text{paint-order:stroke;stroke:var(--navy2);stroke-width:4px;fill:#fff;font:500 14px "Noto Sans JP",sans-serif}
+.flow{stroke-dasharray:6 22;animation:run 6s linear infinite}
+@keyframes run{to{stroke-dashoffset:-280}}
+@media(prefers-reduced-motion:reduce){.flow{animation:none}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px 64px;align-items:start}
+.kicker{color:var(--blue);font-weight:700;font-size:15px;margin:0 0 10px}
+.vals{margin:0;border-top:1px solid var(--line)}
+.vals div{display:grid;grid-template-columns:8em minmax(0,1fr);gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+.vals dt{font-weight:700;color:var(--sub);font-size:15px}
+.vals dd{margin:0;font-family:"Shippori Mincho",serif;font-size:clamp(19px,2vw,23px);line-height:1.6}
+.vals dd small{display:block;font-family:"Noto Sans JP",sans-serif;font-size:15px;color:var(--sub);margin-top:6px;line-height:1.8}
+.svc{background:var(--tint)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:26px 24px}
+.card svg{width:44px;height:44px;display:block;margin-bottom:14px}
+.card h3{font-size:21px;line-height:1.45;margin-bottom:8px}
+.card p{margin:0;color:var(--sub);font-size:15px}
+.str{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px;margin-top:36px}
+.str article{border-left:3px solid var(--silver);padding:6px 0 6px 24px}
+.str h3{font-size:clamp(23px,2.5vw,29px);margin-bottom:10px}
+.str p{margin:0;color:var(--sub)}
+table{width:100%;border-collapse:collapse;margin-top:28px}
+th,td{text-align:left;padding:16px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{width:9em;color:var(--sub);font-weight:500;white-space:nowrap}
+.cta{background:linear-gradient(180deg,var(--navy2),var(--navy));color:#fff}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:center}
+.cta p{color:#cdd9e6;margin:12px 0 0}
+.btn{display:inline-block;background:var(--silver);color:var(--navy);font-weight:700;text-decoration:none;padding:16px 28px;border-radius:4px;font-size:17px}
+.btn:hover,.btn:focus-visible{background:#fff}
+.mail{display:block;margin-top:10px;color:var(--silver2);font-size:15px}
+footer{background:#0a1422;color:#9fb0c4;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+html[lang=en] h1,html[lang=en] h2,html[lang=en] h3{letter-spacing:0}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.lead,.two,.cta .wrap,.str{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}.vals div{grid-template-columns:minmax(0,1fr);gap:4px}th{width:auto}th,td{display:block;padding:6px 0}th{padding-top:16px;border:0}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <nav aria-label="Menu">
+    <a class="logo" href="#top" id="top"><b>蒼源</b><span>SOGEN LLC.</span></a>
+    <div class="menu">
+      <ul>
+        <li><a href="#philosophy" data-k="n1">理念</a></li>
+        <li><a href="#services" data-k="n2">事業内容</a></li>
+        <li><a href="#strength" data-k="n3">強み</a></li>
+        <li><a href="#company" data-k="n4">会社概要</a></li>
+        <li><a href="#contact" data-k="n5">お問い合わせ</a></li>
+      </ul>
+      <div class="lang" role="group" aria-label="Language">
+        <button id="ja" type="button" aria-pressed="true">日本語</button>
+        <button id="en" type="button" aria-pressed="false">English</button>
+      </div>
+    </div>
+  </nav>
+  <div class="lead">
+    <div>
+      <h1 data-k="h1">ブランドの価値を高め、<br>新たな市場を切り拓く。</h1>
+      <p class="tag">Elevating Brands. Opening New Markets.</p>
+    </div>
+    <p class="intro" data-k="intro">合同会社蒼源は、商品、ブランド、人、販路をつなぎ、持続可能な事業成長を実現する会社です。国内外のメーカーとともに、ブランドの価値を確かな販路へ届けます。</p>
+  </div>
+  <div class="fig" id="delta" role="img" aria-label="一つの源から、複数の販路へ流れが分かれていく図"></div>
+</header>
+
+<section class="band" id="philosophy">
+  <div class="wrap two">
+    <div>
+      <p class="kicker" data-k="n1">理念</p>
+      <h2 data-k="ph">マーケティングで、<br>市場への道をひらく。</h2>
+    </div>
+    <dl class="vals">
+      <div><dt data-k="v0t">社是</dt><dd data-k="v0">ブランド価値を高める会社</dd></div>
+      <div><dt data-k="v1t">ミッション</dt><dd data-k="v1">水の如く価値を巡らせ、人と市場を潤す。</dd></div>
+      <div><dt data-k="v2t">ビジョン</dt><dd data-k="v2">静かに浸透し、深く市場を変える。</dd></div>
+      <div><dt data-k="v3t">如水思想</dt><dd><span data-k="v3">水のようにしなやかに。そして、確実に届ける。</span><small data-k="v3s">蒼源は、商品とブランドの強みを読み解き、マーケティングの視点から最適な販路を設計します。市場や取引先の変化に柔軟に合わせながら、ブランドが選ばれ続ける流れをつくる。それが蒼源の考え方です。</small></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band svc" id="services">
+  <div class="wrap">
+    <p class="kicker" data-k="n2">事業内容</p>
+    <h2 data-k="sh">ブランドと販路を、確かな流れでつなぐ。</h2>
+    <div class="grid" id="cards"></div>
+  </div>
+</section>
+
+<section class="band" id="strength">
+  <div class="wrap">
+    <p class="kicker" data-k="n3">強み</p>
+    <h2 data-k="th">国内外のメーカーと、ともに。</h2>
+    <div class="str" id="str"></div>
+  </div>
+</section>
+
+<section class="band svc" id="company">
+  <div class="wrap two">
+    <div>
+      <p class="kicker" data-k="n4">会社概要</p>
+      <h2 data-k="ch">合同会社蒼源</h2>
+    </div>
+    <div style="overflow-x:auto"><table id="info"></table></div>
+  </div>
+</section>
+
+<section class="band cta" id="contact">
+  <div class="wrap">
+    <div>
+      <h2 data-k="ah">ご相談は、蒼源へ。</h2>
+      <p data-k="ap">販路開拓、営業支援、ブランドづくり、日本市場への参入、協業のご提案など、まずはお気軽にご連絡ください。</p>
+    </div>
+    <div>
+      <a class="btn" href="mailto:info@sogen.jp" data-k="ab">メールで相談する</a>
+      <span class="mail">info@sogen.jp</span>
+    </div>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:28px">
+  <div class="wrap"><span data-k="fn">合同会社蒼源　SOGEN LLC.</span><span>© 2026 SOGEN LLC.</span></div>
+</footer>
+
+<script>
+{
+const T={
+ja:{n1:"理念",n2:"事業内容",n3:"強み",n4:"会社概要",n5:"お問い合わせ",
+h1:"ブランドの価値を高め、<br>新たな市場を切り拓く。",
+intro:"合同会社蒼源は、商品、ブランド、人、販路をつなぎ、持続可能な事業成長を実現する会社です。国内外のメーカーとともに、ブランドの価値を確かな販路へ届けます。",
+ph:"マーケティングで、<br>市場への道をひらく。",v0t:"社是",v0:"ブランド価値を高める会社",v1t:"ミッション",v1:"水の如く価値を巡らせ、人と市場を潤す。",v2t:"ビジョン",v2:"静かに浸透し、深く市場を変える。",v3t:"如水思想",v3:"水のようにしなやかに。そして、確実に届ける。",v3s:"蒼源は、商品とブランドの強みを読み解き、マーケティングの視点から最適な販路を設計します。市場や取引先の変化に柔軟に合わせながら、ブランドが選ばれ続ける流れをつくる。それが蒼源の考え方です。",
+sh:"ブランドと販路を、確かな流れでつなぐ。",th:"国内外のメーカーと、ともに。",ch:"合同会社蒼源",
+ah:"ご相談は、蒼源へ。",ap:"販路開拓、営業支援、ブランドづくり、日本市場への参入、協業のご提案など、まずはお気軽にご連絡ください。",ab:"メールで相談する",fn:"合同会社蒼源　SOGEN LLC.",
+fig:"一つの源から、複数の販路へ流れが分かれていく図",
+labels:["卸・商社","スーパーマーケット","ドラッグストア","コンビニエンスストア","専門店","EC・通信販売"],
+svc:[["販路開拓・営業支援","コストコをはじめとする大型流通への導入を、商談準備から条件設計まで支援します。"],["ドラッグストア流通","ドラッグストアチャネルへの展開を、商品特性に合わせて設計します。"],["OEM・商品開発","製造元とのOEM取引を、企画から条件まで一貫してつなぎます。"],["契約交渉","取引条件や契約内容の交渉を、実務の視点で支えます。"],["中長期の販路戦略","目先の一店舗ではなく、数年先を見据えた販路の組み立てを描きます。"],["AI活用・海外企業の日本代表","AIを活かした業務づくりと、海外企業の日本における窓口を担います。"]],
+str:[["販路","コストコやドラッグストアをはじめとする、消費財流通の現場とのつながり。商品を「置ける場所」へ導く道筋を持っています。"],["知恵","流通の現場で積み重ねた知識と経験から生まれる判断。条件交渉から中長期の販路設計まで、実務に根ざした答えを出します。"],["国内のメーカー様へ","新たな販路の開拓と営業の支援で、ブランドの価値を次の市場へ広げます。"],["海外のメーカー様へ","日本市場への参入にあたり、窓口として販路づくりから取引条件の調整まで伴走します。"]],
+info:[["商号","合同会社蒼源（SOGEN LLC.）"],["所在地","神奈川県横浜市"],["事業内容","消費財流通コンサルティング<br>販路開拓・営業支援<br>OEM・商品開発支援"],["お問い合わせ","info@sogen.jp"]]},
+en:{n1:"Philosophy",n2:"Services",n3:"Strengths",n4:"Company",n5:"Contact",
+h1:"Elevating brands,<br>opening new markets.",
+intro:"SOGEN LLC. connects products, brands, people and sales channels to build sustainable business growth. We work with manufacturers in Japan and abroad to carry the value of their brands to the right channels.",
+ph:"Opening the way to market<br>through marketing.",v0t:"Motto",v0:"A company that raises the value of brands",v1t:"Mission",v1:"Let value flow like water, enriching people and markets.",v2t:"Vision",v2:"Permeate quietly; change markets deeply.",v3t:"Like water",v3:"Flexible like water, and always reaching its destination.",v3s:"SOGEN reads the strengths of each product and brand, and designs the best route to market from a marketing perspective. Adapting to changes in markets and partners, we build a flow in which brands keep being chosen. That is how SOGEN thinks.",
+sh:"Connecting brands and channels with a steady flow.",th:"Working with manufacturers in Japan and abroad.",ch:"SOGEN LLC.",
+ah:"Talk to SOGEN.",ap:"Channel development, sales support, brand building, entry into the Japanese market, partnership proposals: please feel free to contact us.",ab:"Contact us by email",fn:"SOGEN LLC.",
+fig:"Diagram of one source branching into several sales channels",
+labels:["Wholesalers & trading companies","Supermarkets","Drugstores","Convenience stores","Specialty stores","E-commerce & mail order"],
+svc:[["Channel development & sales support","Getting products into major retailers such as Costco, from meeting preparation to terms."],["Drugstore distribution","Designing expansion into drugstore channels to suit each product."],["OEM & product development","Connecting OEM deals with manufacturers, from planning to terms."],["Contract negotiation","Supporting negotiation of trading terms and contracts from a practical standpoint."],["Mid- to long-term channel strategy","Planning channel structure years ahead, not just the next store."],["AI adoption & Japan representation","Building AI-driven operations, and acting as the Japan contact for overseas companies."]],
+str:[["Channels","Ties to the front line of consumer-goods retail, including Costco and drugstores, and a clear route to where products can be sold."],["Know-how","Judgment built on knowledge and experience in distribution, giving practical answers from negotiation to long-term channel design."],["For manufacturers in Japan","Opening new channels and supporting sales to carry your brand into the next market."],["For manufacturers overseas","As your contact for entering Japan, we work alongside you from building channels to adjusting trading terms."]],
+info:[["Company name","SOGEN LLC. (合同会社蒼源)"],["Location","Yokohama, Kanagawa, Japan"],["Business","Consumer-goods distribution consulting<br>Channel development & sales support<br>OEM & product development"],["Contact","info@sogen.jp"]]}
+};
+const icons=["M8 30h28M12 30V18h20v12M22 18v-6","M10 14h24v20H10zM22 19v10M17 24h10","M10 32l8-14 6 8 4-6 8 12zM14 14a3 3 0 1 0 0.1 0","M12 10h16l6 6v18H12zM17 21h12M17 26h12","M8 32c8-2 10-14 18-14s8-6 10-8M30 10h6v6","M22 8a14 14 0 1 0 0.1 0M8 22h28M22 8c-6 8-6 20 0 28M22 8c6 8 6 20 0 28"];
+const box=document.getElementById('delta');
+let L=T.ja;
+const draw=()=>{
+  const W=box.clientWidth,H=box.clientHeight,N=8,sx=Math.max(24,W*.05),sy=H*.5,pos=[0,1,3,4,6,7];
+  let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+  let paths='',flows='',txt='';
+  for(let i=0;i<N;i++){
+    const ye=H*(.1+.8*i/(N-1)),w=4+Math.round(10*(1-Math.abs(i-(N-1)/2)/(N/2)));
+    for(let k=0;k<3;k++){
+      const o=(k-1)*(w*.9)+(rnd()-.5)*4;
+      paths+=`<path d="M${sx},${sy} C${sx+W*.32},${sy+o*.3} ${W*.5},${ye+o} ${W},${ye+o}" stroke="url(#g)" stroke-width="${k==1?w:Math.max(1,w/4)}" stroke-opacity="${k==1?.8:.3}" fill="none" stroke-linecap="round"/>`;
+    }
+    flows+=`<path class="flow" style="animation-delay:-${(i*.7).toFixed(1)}s" d="M${sx},${sy} C${sx+W*.32},${sy} ${W*.5},${ye} ${W},${ye}" stroke="#ffffff" stroke-opacity=".7" stroke-width="1.5" fill="none"/>`;
+    const j=pos.indexOf(i);
+    if(j>-1&&W>=520)txt+=`<text x="${W-10}" y="${ye-12}" text-anchor="end">${L.labels[j]}</text>`;
+  }
+  const rings=[34,22,12].map((r,j)=>`<circle cx="${sx}" cy="${sy}" r="${r}" fill="none" stroke="#b8c9db" stroke-opacity="${.25+j*.25}"/>`).join('');
+  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#dfe8f1"/><stop offset=".4" stop-color="#b8c9db"/><stop offset="1" stop-color="#4f7aa6"/></linearGradient></defs>${paths}${flows}${rings}<circle cx="${sx}" cy="${sy}" r="7" fill="#ffffff"/>${txt}</svg>`;
+};
+const setLang=lang=>{
+  L=T[lang];document.documentElement.lang=lang;
+  document.querySelectorAll('[data-k]').forEach(el=>{el.innerHTML=L[el.dataset.k]});
+  document.getElementById('cards').innerHTML=L.svc.map((s,i)=>`<div class="card"><svg viewBox="0 0 44 44" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${icons[i]}"/></svg><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+  document.getElementById('str').innerHTML=L.str.map(s=>`<article><h3>${s[0]}</h3><p>${s[1]}</p></article>`).join('');
+  document.getElementById('info').innerHTML=L.info.map(r=>`<tr><th>${r[0]}</th><td>${r[1]}</td></tr>`).join('');
+  box.setAttribute('aria-label',L.fig);
+  document.getElementById('ja').setAttribute('aria-pressed',lang=='ja');
+  document.getElementById('en').setAttribute('aria-pressed',lang=='en');
+  document.title=lang=='en'?'SOGEN LLC.':'合同会社蒼源 | SOGEN LLC.';
+  draw();
+};
+document.getElementById('ja').onclick=()=>{history.replaceState(null,'','#ja');setLang('ja')};
+document.getElementById('en').onclick=()=>{history.replaceState(null,'','#en');setLang('en')};
+addEventListener('hashchange',()=>{if(location.hash=='#en'||location.hash=='#ja')setLang(location.hash.slice(1))});
+setLang(location.hash=='#en'?'en':'ja');
+const ro=new ResizeObserver(draw);ro.observe(box);
+}
+</script>
+
+</body>
+</html>
